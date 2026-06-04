@@ -1,0 +1,303 @@
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+html {
+  color-scheme: light;
+  @include mat.theme(
+    (
+      color: (
+        theme-type: light,
+        primary: mat.$azure-palette,
+        tertiary: mat.$blue-palette,
+      ),
+      typography: (
+        brand-family: 'Inter',
+        plain-family: 'Inter',
+        bold-weight: 600,
+        medium-weight: 500,
+        regular-weight: 400,
+      ),
+      density: (
+        scale: 0,
+      ),
+    )
+  );
+}
+
+:root {
+  --font-sans: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --sidebar-bg: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+  --sidebar-width: 260px;
+  --accent: #4f46e5;
+  --accent-soft: #eef2ff;
+  --surface: #f4f6fb;
+  --surface-card: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --border-subtle: #e2e8f0;
+  --field-bg: #fafbff;
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --field-height: 56px;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--surface);
+  color: var(--text-primary);
+}
+
+/* ——— Поля ввода: глобально внутри админки ——— */
+.admin-app .mat-mdc-form-field {
+  width: 100%;
+  margin: 0 !important;
+  display: block;
+  font-family: var(--font-sans);
+}
+
+.admin-app .mat-mdc-form-field .mat-mdc-text-field-wrapper {
+  background-color: var(--field-bg) !important;
+  border-radius: var(--radius-md) !important;
+  padding: 0 12px !important;
+}
+
+.admin-app .mat-mdc-form-field .mdc-notched-outline .mdc-notched-outline__leading,
+.admin-app .mat-mdc-form-field .mdc-notched-outline .mdc-notched-outline__notch,
+.admin-app .mat-mdc-form-field .mdc-notched-outline .mdc-notched-outline__trailing {
+  border-color: var(--border-subtle) !important;
+}
+
+.admin-app .mat-mdc-form-field.mat-focused .mdc-notched-outline .mdc-notched-outline__leading,
+.admin-app .mat-mdc-form-field.mat-focused .mdc-notched-outline .mdc-notched-outline__notch,
+.admin-app .mat-mdc-form-field.mat-focused .mdc-notched-outline .mdc-notched-outline__trailing {
+  border-color: var(--accent) !important;
+  border-width: 2px !important;
+}
+
+.admin-app .mat-mdc-form-field .mat-mdc-form-field-infix {
+  min-height: var(--field-height) !important;
+  padding-top: 16px !important;
+  padding-bottom: 16px !important;
+  width: 100%;
+}
+
+.admin-app .mat-mdc-form-field .mat-mdc-floating-label,
+.admin-app .mat-mdc-form-field .mdc-floating-label {
+  font-weight: 500 !important;
+  color: var(--text-secondary) !important;
+}
+
+.admin-app .mat-mdc-form-field.mat-focused .mat-mdc-floating-label {
+  color: var(--accent) !important;
+}
+
+.admin-app .mat-mdc-form-field .mat-mdc-input-element,
+.admin-app .mat-mdc-form-field .mat-mdc-select-value {
+  font-size: 0.95rem !important;
+  color: var(--text-primary) !important;
+}
+
+.admin-app .mat-mdc-form-field .mat-mdc-form-field-subscript-wrapper {
+  height: 20px !important;
+  margin-top: 6px !important;
+}
+
+.admin-app .mat-mdc-form-field .mat-mdc-form-field-bottom-align::before {
+  display: none;
+}
+
+.admin-app .mat-mdc-form-field-icon-suffix,
+.admin-app .mat-mdc-form-field-icon-prefix {
+  padding: 0 4px;
+}
+
+.admin-app .mat-mdc-select-arrow {
+  color: var(--text-secondary);
+}
+
+/* Сетки форм */
+.fd-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.fd-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.fd-section-title {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.fd-party-box {
+  padding: 1.25rem 1.35rem 1.35rem;
+  background: #f8fafc;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.fd-party-label {
+  margin: 0 0 0.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.fd-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.25rem;
+  row-gap: 1.25rem;
+}
+
+.fd-input-action {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.fd-input-action .mat-mdc-form-field {
+  flex: 1;
+  min-width: 0;
+}
+
+.fd-input-action .fd-side-btn {
+  flex-shrink: 0;
+  margin-top: 2px;
+  height: var(--field-height);
+  width: var(--field-height);
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: var(--radius-md) !important;
+  background: var(--field-bg) !important;
+  color: var(--accent) !important;
+}
+
+.fd-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 1.35rem 1.5rem;
+}
+
+.fd-toolbar .mat-mdc-form-field {
+  flex: 1 1 240px;
+  max-width: 320px;
+}
+
+.fd-toolbar .fd-toolbar-btn {
+  flex-shrink: 0;
+  margin-top: 2px;
+  height: var(--field-height);
+  min-width: 120px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 720px) {
+  .fd-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .fd-toolbar .mat-mdc-form-field {
+    max-width: none;
+    flex: 1 1 100%;
+  }
+}
+
+.mat-mdc-card-content {
+  padding: 1.25rem 1.5rem 1.5rem !important;
+}
+
+.mat-mdc-card-header {
+  padding: 1.25rem 1.5rem 0 !important;
+}
+
+.data-panel {
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.data-panel .mat-mdc-table {
+  background: transparent;
+}
+
+.data-panel .mat-mdc-header-row {
+  background: #f8fafc;
+}
+
+.data-panel .mat-mdc-header-cell {
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.empty-state {
+  padding: 2.5rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.preset-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem;
+  background: #fafbff;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+  text-align: left;
+  font-family: inherit;
+}
+
+.preset-card:hover:not(:disabled) {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.preset-card:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.preset-card h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.preset-card p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}

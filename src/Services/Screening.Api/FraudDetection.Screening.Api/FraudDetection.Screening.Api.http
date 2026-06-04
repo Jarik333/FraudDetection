@@ -1,0 +1,6 @@
+@FraudDetection.Screening.Api_HostAddress = http://localhost:5229
+
+GET {{FraudDetection.Screening.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

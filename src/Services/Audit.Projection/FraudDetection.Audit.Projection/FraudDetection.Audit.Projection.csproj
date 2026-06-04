@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <PackageReference Include="Serilog.AspNetCore" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\FraudDetection.BuildingBlocks.Messaging\FraudDetection.BuildingBlocks.Messaging.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\FraudDetection.BuildingBlocks.Observability\FraudDetection.BuildingBlocks.Observability.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\FraudDetection.BuildingBlocks.Persistence\FraudDetection.BuildingBlocks.Persistence.csproj" />
+    <ProjectReference Include="..\..\..\Shared\FraudDetection.Events\FraudDetection.Events.csproj" />
+    <ProjectReference Include="..\..\..\Shared\FraudDetection.Domain\FraudDetection.Domain.csproj" />
+  </ItemGroup>
+</Project>

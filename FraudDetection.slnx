@@ -1,0 +1,39 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/FraudDetection.BuildingBlocks.Caching/FraudDetection.BuildingBlocks.Caching.csproj" />
+    <Project Path="src/BuildingBlocks/FraudDetection.BuildingBlocks.Messaging/FraudDetection.BuildingBlocks.Messaging.csproj" />
+    <Project Path="src/BuildingBlocks/FraudDetection.BuildingBlocks.Observability/FraudDetection.BuildingBlocks.Observability.csproj" />
+    <Project Path="src/BuildingBlocks/FraudDetection.BuildingBlocks.Persistence/FraudDetection.BuildingBlocks.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/Admin/">
+    <Project Path="src/Services/Admin/FraudDetection.Admin.Bff/FraudDetection.Admin.Bff.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Audit.Projection/">
+    <Project Path="src/Services/Audit.Projection/FraudDetection.Audit.Projection/FraudDetection.Audit.Projection.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Decision.Service/">
+    <Project Path="src/Services/Decision.Service/FraudDetection.Decision.Service/FraudDetection.Decision.Service.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Lists.Service/">
+    <Project Path="src/Services/Lists.Service/FraudDetection.Lists.Service/FraudDetection.Lists.Service.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Rules.Engine/">
+    <Project Path="src/Services/Rules.Engine/FraudDetection.Rules.Engine/FraudDetection.Rules.Engine.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Scoring.Service/">
+    <Project Path="src/Services/Scoring.Service/FraudDetection.Scoring.Service/FraudDetection.Scoring.Service.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Screening.Api/">
+    <Project Path="src/Services/Screening.Api/FraudDetection.Screening.Api/FraudDetection.Screening.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Screening.Orchestrator/">
+    <Project Path="src/Services/Screening.Orchestrator/FraudDetection.Screening.Orchestrator/FraudDetection.Screening.Orchestrator.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/FraudDetection.Contracts/FraudDetection.Contracts.csproj" />
+    <Project Path="src/Shared/FraudDetection.Domain/FraudDetection.Domain.csproj" />
+    <Project Path="src/Shared/FraudDetection.Events/FraudDetection.Events.csproj" />
+  </Folder>
+</Solution>
